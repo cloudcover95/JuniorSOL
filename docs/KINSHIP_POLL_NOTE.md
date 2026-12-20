@@ -1,9 +1,9 @@
-# Kinship-Style Research Polling
+# Kinship Poll Note
 
 Protocol: goldend-osai-omega/1
 
-Local, non-binding member pins and polls live in:
+The general kinship pin + multi-use poll lives in:
 
-**cloudcover95/JuniorHome** → `kernel/sol/kinship_poll.py`
+**cloudcover95/JuniorLLM** → `kinship/poll.py`
 
-Research only. Non-custodial. Not a regulated credit union. Not a binding vote on real capital.
+JuniorSOL can consume it for research credit-union style polling if desired. Users who do not participate in JuniorSOL can ignore this repo and use the JuniorLLM module directly. Non-binding, non-custodial.
